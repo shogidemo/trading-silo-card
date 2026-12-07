@@ -17,6 +17,6 @@
     "build:voyage": "turbo build --filter=grain-voyage"
   },
   "devDependencies": {
-    "turbo": "^2.3.0"
+    "turbo": "^2.9.14"
   }
 }
