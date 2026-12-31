@@ -2,19 +2,19 @@
 
 ## プロジェクト構成とモジュール整理
 - `src/app/` に Next.js App Router のページ (`page.tsx`, ルート配下フォルダ) を配置します。
-- `src/components/` は再利用 UI コンポーネントを格納します（例: `Card/`, `Layout/`, `Map/`）。
+- `src/components/` には再利用可能な UI コンポーネントを格納します（例: `Card/`, `Layout/`, `Map/`）。
 - `src/data/` にクイズ/カードの静的データを置きます。
 - `src/context/` は収集状況や統計のグローバル状態を管理します。
-- `src/hooks/` はカスタムフック（アクセシビリティ/モーション対応など）を置きます。
-- `src/lib/` はユーティリティやヘルパー関数を置きます。
-- `src/types/` は TypeScript の型定義をまとめます。
+- `src/hooks/` にはカスタムフック（アクセシビリティ/モーション対応など）を置きます。
+- `src/lib/` にはユーティリティやヘルパー関数を置きます。
+- `src/types/` には TypeScript の型定義をまとめます。
 - `e2e/` は Playwright の E2E テストです。
 - `public/` は静的アセットの配置先です。
 
 ## ビルド・テスト・開発コマンド
 - `npm run dev`: ローカル開発サーバーを起動（`http://localhost:3000`）。
 - `npm run build`: 本番ビルドを作成。
-- `npm run start`: ビルド後の本番サーバー起動。
+- `npm run start`: ビルド後に本番サーバーを起動。
 - `npm run lint`: Next.js ESLint チェック。
 - `npm run validate:data`: 静的データの検証。
 - `npm run test:e2e`: Playwright の E2E テストをヘッドレス実行。
@@ -28,7 +28,7 @@
 ## テスト方針
 - E2E テストは Playwright（`e2e/`）。
 - テスト名は機能/ユーザーフローが分かるように記述します。
-- UI やフロー変更時は `npm run test:e2e` を実行してください。
+- UI やフローを変更したときは `npm run test:e2e` を実行してください。
 
 ## コミット & PR ルール
 - コミットメッセージは **日本語のコンベンショナルコミット** 形式にします。
